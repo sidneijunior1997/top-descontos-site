@@ -253,51 +253,25 @@
       }
       .coupon-note svg { width: 18px; height: 18px; flex: none; color: var(--purple-deep); margin-top: 1px; }
 
-      /* ---------- Feedbacks (celular) ---------- */
-      .phone-stage { display: flex; justify-content: center; padding: 6px 0 12px; }
-      .phone {
-        position: relative;
-        width: min(350px, 94vw);
-        background: #150e28;
-        border: 1.5px solid #372b5c;
-        border-radius: 48px;
-        padding: 11px;
-        box-shadow: var(--shadow-lg);
-      }
-      .phone-screen {
-        position: relative;
-        border-radius: 38px;
-        overflow: hidden;
-        background: linear-gradient(180deg, #251847, #1a1132 55%, #150e28);
-        height: min(600px, 74vh);
-      }
-      .phone-notch {
-        position: absolute; top: 10px; left: 50%; transform: translateX(-50%);
-        width: 96px; height: 22px; border-radius: 999px; background: #0a0516; z-index: 5;
-      }
-      .phone-screen::before, .phone-screen::after {
-        content: ""; position: absolute; left: 0; right: 0; height: 52px; z-index: 3; pointer-events: none;
-      }
-      .phone-screen::before { top: 0; background: linear-gradient(180deg, rgba(37,24,71,.92), transparent); }
-      .phone-screen::after { bottom: 0; background: linear-gradient(0deg, rgba(21,14,40,.92), transparent); }
-      .fb-scroll {
-        height: 100%; overflow-y: auto; overscroll-behavior: contain;
-        padding: 50px 14px 22px;
-        scrollbar-width: none; -ms-overflow-style: none;
-      }
-      .fb-scroll::-webkit-scrollbar { display: none; }
-      .fb-track { display: flex; flex-direction: column; gap: 12px; padding-bottom: 12px; }
+      /* ---------- Feedbacks ---------- */
+      .fb-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
       .fb-card {
-        background: rgba(255, 255, 255, .07);
-        border: 1px solid rgba(255, 255, 255, .13);
-        border-radius: 18px; padding: 10px;
+        background: var(--surface); border: 1.5px solid var(--border); border-radius: var(--radius);
+        overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow);
       }
       .fb-card img {
         width: 100%; aspect-ratio: 4 / 3; object-fit: cover;
-        border-radius: 12px; display: block; background: #2a1f4d;
+        display: block; background: var(--purple-softer);
       }
-      .fb-name { margin-top: 10px; font-weight: 800; font-size: .95rem; color: #cdbcf7; letter-spacing: -.01em; }
-      .fb-msg { margin: 4px 0 0; color: #f1ebfe; font-size: .92rem; line-height: 1.55; font-weight: 500; }
+      .fb-name { margin: 14px 18px 0; font-weight: 800; font-size: 1rem; color: var(--ink); letter-spacing: -.01em; }
+      .fb-msg { margin: 4px 18px 0; color: var(--ink-2); font-size: .95rem; line-height: 1.6; font-weight: 600; }
+      .fb-card .fb-msg:last-child { margin-bottom: 18px; }
+      @media (max-width: 900px) {
+        .fb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+      @media (max-width: 600px) {
+        .fb-grid { grid-template-columns: 1fr; }
+      }
 
       /* ---------- Bot do Telegram ---------- */
       .bot-card {
@@ -633,81 +607,128 @@
           <div class="sec-head">
             <div>
               <h2>O que os membros dizem</h2>
-              <p>261 mensagens de 'chegou' no grupo do Telegram</p>
+              <p>recebidos dos membros do canal</p>
             </div>
           </div>
 
-          <div class="phone-stage">
-            <div class="phone">
-              <div class="phone-screen">
-                <div class="phone-notch"></div>
-                <div class="fb-scroll" id="fbScroll" tabindex="0" aria-label="Depoimentos dos membros — role para ler">
-                  <div class="fb-track">
+          <div class="fb-grid">
                     <article class="fb-card">
-                      <img src="assets/feedbacks/fb-andrey.jpg" data-fb="andrey" alt="Foto do tênis que o Andrey recebeu" width="600" height="549" loading="lazy" />
+                      <img src="assets/feedbacks/fb-andrey.jpg" data-fb="andrey" alt="Foto do tênis que o Andrey recebeu" width="600" height="450" loading="lazy" />
                       <div class="fb-name">Andrey</div>
                       <p class="fb-msg">Adm, chegou o Reps 1 da Under. Confesso que eu iria trocar porque disseram que a forma era pequena, mas calcei e usei ele uma vez, curti demais! Encaixou bem pro meu nº e é bonito demais! Obg admiro!</p>
                     </article>
                     <article class="fb-card">
-                      <img src="assets/feedbacks/fb-maria-julia.jpg" data-fb="maria-julia" alt="Foto do tênis que a Maria Júlia recebeu" width="600" height="464" loading="lazy" />
+                      <img src="assets/feedbacks/fb-witim.jpg" data-fb="witim" alt="Foto do tênis que o Witim recebeu" width="600" height="450" loading="lazy" />
+                      <div class="fb-name">Witim</div>
+                      <p class="fb-msg">Chegou Ademir. Comprei com o cupom que rolou. Caramba, eu era muito puto que todo gazelle que comprei/experimentei não ficava bom no meu pé, mas esse ficou muito bom e achei bem parecido com a linha, ele tem uma forma que lembra muito o Stan Smith</p>
+                    </article>
+                    <article class="fb-card">
+                      <img src="assets/feedbacks/fb-maria-julia.jpg" data-fb="maria-julia" alt="Foto do tênis que a Maria Júlia recebeu" width="600" height="450" loading="lazy" />
                       <div class="fb-name">Maria Júlia</div>
                       <p class="fb-msg">chegou o brabo adm, da paquetá</p>
                       <p class="fb-msg">dos nikes que eu já tive esse aqui foi o mais bem acabado e bem feito que eu vi, impressionante</p>
                     </article>
                     <article class="fb-card">
-                      <img src="assets/feedbacks/fb-witim.jpg" data-fb="witim" alt="Foto do tênis que o Witim recebeu" width="600" height="563" loading="lazy" />
-                      <div class="fb-name">Witim</div>
-                      <p class="fb-msg">Chegou Ademir. Comprei com o cupom que rolou. Caramba, eu era muito puto que todo gazelle que comprei/experimentei não ficava bom no meu pé, mas esse ficou muito bom e achei bem parecido com a linha, ele tem uma forma que lembra muito o Stan Smith</p>
-                    </article>
-                    <article class="fb-card">
-                      <img src="assets/feedbacks/fb-deibson.jpg" data-fb="deibson" alt="Foto do tênis que o Deibson Marlon recebeu" width="600" height="576" loading="lazy" />
+                      <img src="assets/feedbacks/fb-deibson.jpg" data-fb="deibson" alt="Foto do tênis que o Deibson Marlon recebeu" width="600" height="450" loading="lazy" />
                       <div class="fb-name">Deibson Marlon</div>
                       <p class="fb-msg">A máquina chegou, domingo vou batizar ele correndo a Maratona da Maurício de Nassau em Recife 😎</p>
                     </article>
                     <article class="fb-card">
-                      <img src="assets/feedbacks/fb-wesley.jpg" data-fb="wesley" alt="Foto do tênis que o Wesley recebeu" width="600" height="500" loading="lazy" />
-                      <div class="fb-name">Wesley</div>
-                      <p class="fb-msg">Chegou hoje. Lindão! E olha que nem queria essa cor.</p>
-                    </article>
-                    <article class="fb-card">
-                      <img src="assets/feedbacks/fb-nata.jpg" data-fb="nata" alt="Foto do tênis que o Natã recebeu" width="600" height="347" loading="lazy" />
+                      <img src="assets/feedbacks/fb-nata.jpg" data-fb="nata" alt="Foto do tênis que o Natã recebeu" width="600" height="450" loading="lazy" />
                       <div class="fb-name">Natã</div>
                       <p class="fb-msg">Chegou adm, tênis é lindo, tem nem o que falar, serviu certinho</p>
                     </article>
                     <article class="fb-card">
-                      <img src="assets/feedbacks/fb-benio.jpg" data-fb="benio" alt="Foto do tênis que o Benio Sales Jr. recebeu" width="600" height="553" loading="lazy" />
-                      <div class="fb-name">Benio Sales Jr.</div>
-                      <p class="fb-msg">chegou meu filhote 😍</p>
+                      <img src="assets/feedbacks/fb-wesley.jpg" data-fb="wesley" alt="Foto do tênis que o Wesley recebeu" width="600" height="450" loading="lazy" />
+                      <div class="fb-name">Wesley</div>
+                      <p class="fb-msg">Chegou hoje. Lindão! E olha que nem queria essa cor.</p>
                     </article>
                     <article class="fb-card">
-                      <img src="assets/feedbacks/fb-matheus.jpg" data-fb="matheus" alt="Foto do tênis que o Matheus Motta recebeu" width="600" height="447" loading="lazy" />
-                      <div class="fb-name">Matheus Motta</div>
-                      <p class="fb-msg">Chegou adm, bonitão</p>
-                    </article>
-                    <article class="fb-card">
-                      <img src="assets/feedbacks/fb-marllon.jpg" data-fb="marllon" alt="Foto do tênis que o Marllon Proença recebeu" width="600" height="573" loading="lazy" />
+                      <img src="assets/feedbacks/fb-marllon.jpg" data-fb="marllon" alt="Foto do tênis que o Marllon Proença recebeu" width="600" height="450" loading="lazy" />
                       <div class="fb-name">Marllon Proença</div>
                       <p class="fb-msg">Chegou hoje o forum 2000 adm, muito lindo e mto confortável</p>
                     </article>
                     <article class="fb-card">
-                      <img src="assets/feedbacks/fb-leticia.jpg" data-fb="leticia" alt="Foto do tênis que a Letícia Gn recebeu" width="600" height="527" loading="lazy" />
-                      <div class="fb-name">Letícia Gn</div>
-                      <p class="fb-msg">Chegou aqui! Promo da artwalk</p>
+                      <img src="assets/feedbacks/fb-benio.jpg" data-fb="benio" alt="Foto do tênis que o Benio Sales Jr. recebeu" width="600" height="450" loading="lazy" />
+                      <div class="fb-name">Benio Sales Jr.</div>
+                      <p class="fb-msg">chegou meu filhote 😍</p>
                     </article>
                     <article class="fb-card">
-                      <img src="assets/feedbacks/fb-luiz.jpg" data-fb="luiz" alt="Foto do tênis que o Luiz Antonio de Faria Júnior recebeu" width="600" height="444" loading="lazy" />
+                      <img src="assets/feedbacks/fb-luiz.jpg" data-fb="luiz" alt="Foto do tênis que o Luiz Antonio de Faria Júnior recebeu" width="600" height="450" loading="lazy" />
                       <div class="fb-name">Luiz Antonio de Faria Júnior</div>
                       <p class="fb-msg">Chegou admito, belíssimo pisante</p>
                     </article>
                     <article class="fb-card">
-                      <img src="assets/feedbacks/fb-san.jpg" data-fb="san" alt="Foto do tênis que o San recebeu" width="600" height="553" loading="lazy" />
+                      <img src="assets/feedbacks/fb-matheus.jpg" data-fb="matheus" alt="Foto do tênis que o Matheus Motta recebeu" width="600" height="450" loading="lazy" />
+                      <div class="fb-name">Matheus Motta</div>
+                      <p class="fb-msg">Chegou adm, bonitão</p>
+                    </article>
+                    <article class="fb-card">
+                      <img src="assets/feedbacks/fb-leticia.jpg" data-fb="leticia" alt="Foto do tênis que a Letícia Gn recebeu" width="600" height="450" loading="lazy" />
+                      <div class="fb-name">Letícia Gn</div>
+                      <p class="fb-msg">Chegou aqui! Promo da artwalk</p>
+                    </article>
+                    <article class="fb-card">
+                      <img src="assets/feedbacks/fb-san.jpg" data-fb="san" alt="Foto do tênis que o San recebeu" width="600" height="450" loading="lazy" />
                       <div class="fb-name">San</div>
                       <p class="fb-msg">Chegou ontem, tudo certinho</p>
                     </article>
-                  </div>
-                </div>
-              </div>
-            </div>
+                    <article class="fb-card">
+                      <img src="assets/feedbacks/fb-nata-puma.jpg" data-fb="nata-puma" alt="Foto do tênis Puma que o Natã recebeu" width="600" height="450" loading="lazy" />
+                      <div class="fb-name">Natã</div>
+                      <p class="fb-msg">Fez a boa essa semana ADM, chegou ontem, tudo certo. Agora falta o adi2000 que peguei também</p>
+                    </article>
+                    <article class="fb-card">
+                      <img src="assets/feedbacks/fb-j.jpg" data-fb="j" alt="Foto do tênis que o J recebeu" width="600" height="450" loading="lazy" />
+                      <div class="fb-name">J</div>
+                      <p class="fb-msg">Aqui já chegou adm, valeu!</p>
+                    </article>
+                    <article class="fb-card">
+                      <img src="assets/feedbacks/fb-gabriel.jpg" data-fb="gabriel" alt="Foto do tênis que o Gabriel recebeu" width="600" height="450" loading="lazy" />
+                      <div class="fb-name">Gabriel</div>
+                      <p class="fb-msg">Aqui já chegou</p>
+                    </article>
+                    <article class="fb-card">
+                      <img src="assets/feedbacks/fb-gustavo.jpg" data-fb="gustavo" alt="Foto do tênis que o Gustavo Sena recebeu" width="600" height="450" loading="lazy" />
+                      <div class="fb-name">Gustavo Sena</div>
+                      <p class="fb-msg">Chegou ADM</p>
+                    </article>
+                    <article class="fb-card">
+                      <img src="assets/feedbacks/fb-rider.jpg" data-fb="rider" alt="Foto do tênis que o Rider Xisnove recebeu" width="600" height="450" loading="lazy" />
+                      <div class="fb-name">Rider Xisnove</div>
+                      <p class="fb-msg">Chegou admiro</p>
+                    </article>
+                    <article class="fb-card">
+                      <img src="assets/feedbacks/fb-tio-bona.jpg" data-fb="tio-bona" alt="Foto do tênis que o Tio Bona recebeu" width="600" height="450" loading="lazy" />
+                      <div class="fb-name">Tio Bona</div>
+                      <p class="fb-msg">Chegou o X-Ray 3, Ademirson</p>
+                    </article>
+                    <article class="fb-card">
+                      <img src="assets/feedbacks/fb-edu.jpg" data-fb="edu" alt="Foto do tênis que o Edu recebeu" width="600" height="450" loading="lazy" />
+                      <div class="fb-name">Edu</div>
+                      <p class="fb-msg">O brabo chegou</p>
+                    </article>
+                    <article class="fb-card">
+                      <img src="assets/feedbacks/fb-guilherme.jpg" data-fb="guilherme" alt="Foto do tênis que o Guilherme recebeu" width="600" height="450" loading="lazy" />
+                      <div class="fb-name">Guilherme</div>
+                      <p class="fb-msg">Olha quem chegou 🥰</p>
+                    </article>
+                    <article class="fb-card">
+                      <img src="assets/feedbacks/fb-biel.jpg" data-fb="biel" alt="Foto do tênis que o Biel recebeu" width="600" height="450" loading="lazy" />
+                      <div class="fb-name">Biel</div>
+                      <p class="fb-msg">chegou adm</p>
+                    </article>
+                    <article class="fb-card">
+                      <img src="assets/feedbacks/fb-a.jpg" data-fb="a" alt="Foto do tênis que o A recebeu" width="600" height="450" loading="lazy" />
+                      <div class="fb-name">A</div>
+                      <p class="fb-msg">Chegou, adm</p>
+                    </article>
+                    <article class="fb-card">
+                      <img src="assets/feedbacks/fb-marilux.jpg" data-fb="marilux" alt="Foto do tênis que a Marilux F recebeu" width="600" height="450" loading="lazy" />
+                      <div class="fb-name">Marilux F</div>
+                      <p class="fb-msg">Chegou, Adm. Top 🔝</p>
+                    </article>
+
           </div>
         </section>
 
@@ -1197,65 +1218,6 @@
         tabs.forEach(function (t) {
           t.addEventListener('click', function () { activate(t.getAttribute('data-tab')); });
         });
-      })();
-    </script>
-
-    <script>
-      // Feedbacks: os depoimentos rolam sozinhos dentro do celular, em
-      // loop. A rolagem pausa com o mouse por cima, com o toque na tela
-      // ou com o foco, e a pessoa também pode rolar manualmente.
-      (function () {
-        var scroller = document.getElementById('fbScroll');
-        if (!scroller) return;
-        var track = scroller.querySelector('.fb-track');
-        if (!track) return;
-        var clone = track.cloneNode(true);
-        clone.setAttribute('aria-hidden', 'true');
-        clone.querySelectorAll('img').forEach(function (img) {
-          img.removeAttribute('data-fb');
-          img.alt = '';
-        });
-        scroller.appendChild(clone);
-
-        var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        var paused = false;
-        var resumeTimer = null;
-        function pause() {
-          paused = true;
-          if (resumeTimer) { clearTimeout(resumeTimer); resumeTimer = null; }
-        }
-        function resumeSoon(ms) {
-          if (resumeTimer) clearTimeout(resumeTimer);
-          resumeTimer = setTimeout(function () { paused = false; }, ms);
-        }
-        scroller.addEventListener('mouseenter', pause);
-        scroller.addEventListener('mouseleave', function () { resumeSoon(500); });
-        scroller.addEventListener('pointerdown', pause);
-        scroller.addEventListener('wheel', function () { pause(); resumeSoon(1800); }, { passive: true });
-        scroller.addEventListener('touchstart', pause, { passive: true });
-        scroller.addEventListener('touchend', function () { resumeSoon(1800); }, { passive: true });
-        window.addEventListener('pointerup', function () { resumeSoon(1800); });
-        scroller.addEventListener('focusin', pause);
-        scroller.addEventListener('focusout', function () { resumeSoon(500); });
-        // Mantém o loop contínuo também na rolagem manual
-        scroller.addEventListener('scroll', function () {
-          var loop = track.offsetHeight;
-          if (loop > 0 && scroller.scrollTop >= loop) scroller.scrollTop -= loop;
-        });
-
-        var last = null;
-        function step(ts) {
-          requestAnimationFrame(step);
-          if (reduceMotion || paused || scroller.offsetParent === null) { last = ts; return; }
-          var loop = track.offsetHeight;
-          if (!loop) { last = ts; return; }
-          if (last === null) last = ts;
-          var dt = Math.min(ts - last, 50);
-          last = ts;
-          scroller.scrollTop += dt * 0.032;
-          if (scroller.scrollTop >= loop) scroller.scrollTop -= loop;
-        }
-        requestAnimationFrame(step);
       })();
     </script>
 
