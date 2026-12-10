@@ -254,10 +254,11 @@
       .coupon-note svg { width: 18px; height: 18px; flex: none; color: var(--purple-deep); margin-top: 1px; }
 
       /* ---------- Feedbacks ---------- */
-      .fb-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+      .fb-grid { columns: 2; column-gap: 16px; }
       .fb-card {
         background: var(--surface); border: 1.5px solid var(--border); border-radius: var(--radius);
         overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow);
+        break-inside: avoid; margin-bottom: 16px;
       }
       .fb-name {
         padding: 14px 18px 12px; font-weight: 800; font-size: 1.05rem; color: var(--ink); letter-spacing: -.01em;
@@ -268,7 +269,7 @@
         display: block; background: var(--purple-softer);
       }
       @media (max-width: 600px) {
-        .fb-grid { grid-template-columns: 1fr; }
+        .fb-grid { columns: 1; }
       }
 
       /* ---------- Bot do Telegram ---------- */
@@ -620,7 +621,7 @@
             </article>
             <article class="fb-card">
               <div class="fb-name">Maria Júlia</div>
-              <img src="assets/feedbacks/fb-maria-julia.jpg?v=abdf3116" data-fb="maria-julia" alt="Print da mensagem da Maria Júlia no Telegram, com a foto do tênis que ela recebeu" width="460" height="525" loading="lazy" />
+              <img src="assets/feedbacks/fb-maria-julia.jpg?v=b034649d" data-fb="maria-julia" alt="Print da mensagem da Maria Júlia no Telegram, com a foto do tênis que ela recebeu" width="460" height="497" loading="lazy" />
             </article>
             <article class="fb-card">
               <div class="fb-name">Deibson Marlon</div>
@@ -628,11 +629,11 @@
             </article>
             <article class="fb-card">
               <div class="fb-name">Natã</div>
-              <img src="assets/feedbacks/fb-nata.jpg?v=5e22067e" data-fb="nata" alt="Print da mensagem do Natã no Telegram, com a foto do tênis que ele recebeu" width="460" height="360" loading="lazy" />
+              <img src="assets/feedbacks/fb-nata.jpg?v=ad670740" data-fb="nata" alt="Print da mensagem do Natã no Telegram, com a foto do tênis que ele recebeu" width="460" height="296" loading="lazy" />
             </article>
             <article class="fb-card">
               <div class="fb-name">Wesley</div>
-              <img src="assets/feedbacks/fb-wesley.jpg?v=d7e7907c" data-fb="wesley" alt="Print da mensagem do Wesley no Telegram, com a foto do tênis que ele recebeu" width="460" height="507" loading="lazy" />
+              <img src="assets/feedbacks/fb-wesley.jpg?v=b7a1d356" data-fb="wesley" alt="Print da mensagem do Wesley no Telegram, com a foto do tênis que ele recebeu" width="460" height="447" loading="lazy" />
             </article>
             <article class="fb-card">
               <div class="fb-name">Marllon Proença</div>
@@ -652,7 +653,7 @@
             </article>
             <article class="fb-card">
               <div class="fb-name">Letícia Gn</div>
-              <img src="assets/feedbacks/fb-leticia.jpg?v=e3bc0766" data-fb="leticia" alt="Print da mensagem da Letícia Gn no Telegram, com a foto do tênis que ela recebeu" width="460" height="490" loading="lazy" />
+              <img src="assets/feedbacks/fb-leticia.jpg?v=982ae5a3" data-fb="leticia" alt="Print da mensagem da Letícia Gn no Telegram, com a foto do tênis que ela recebeu" width="460" height="458" loading="lazy" />
             </article>
             <article class="fb-card">
               <div class="fb-name">San</div>
@@ -660,47 +661,127 @@
             </article>
             <article class="fb-card">
               <div class="fb-name">Natã</div>
-              <img src="assets/feedbacks/fb-nata-puma.jpg?v=aaa9de6b" data-fb="nata-puma" alt="Print da mensagem do Natã no Telegram, com a foto do tênis Puma que ele recebeu" width="460" height="542" loading="lazy" />
+              <img src="assets/feedbacks/fb-nata-puma.jpg?v=635beff6" data-fb="nata-puma" alt="Print da mensagem do Natã no Telegram, com a foto do tênis Puma que ele recebeu" width="460" height="444" loading="lazy" />
             </article>
             <article class="fb-card">
               <div class="fb-name">J</div>
-              <img src="assets/feedbacks/fb-j.jpg?v=4565b6d4" data-fb="j" alt="Print da mensagem do J no Telegram, com a foto do tênis que ele recebeu" width="460" height="520" loading="lazy" />
+              <img src="assets/feedbacks/fb-j.jpg?v=64ea1dfc" data-fb="j" alt="Print da mensagem do J no Telegram, com a foto do tênis que ele recebeu" width="460" height="458" loading="lazy" />
             </article>
             <article class="fb-card">
               <div class="fb-name">Gabriel</div>
-              <img src="assets/feedbacks/fb-gabriel.jpg?v=72a4e4ed" data-fb="gabriel" alt="Print da mensagem do Gabriel no Telegram, com a foto do tênis que ele recebeu" width="460" height="522" loading="lazy" />
+              <img src="assets/feedbacks/fb-gabriel.jpg?v=76cb513d" data-fb="gabriel" alt="Print da mensagem do Gabriel no Telegram, com a foto do tênis que ele recebeu" width="460" height="462" loading="lazy" />
             </article>
             <article class="fb-card">
               <div class="fb-name">Gustavo Sena</div>
-              <img src="assets/feedbacks/fb-gustavo.jpg?v=c96e6fda" data-fb="gustavo" alt="Print da mensagem do Gustavo Sena no Telegram, com a foto do tênis que ele recebeu" width="460" height="515" loading="lazy" />
+              <img src="assets/feedbacks/fb-gustavo.jpg?v=81d882a1" data-fb="gustavo" alt="Print da mensagem do Gustavo Sena no Telegram, com a foto do tênis que ele recebeu" width="460" height="477" loading="lazy" />
             </article>
             <article class="fb-card">
               <div class="fb-name">Rider Xisnove</div>
-              <img src="assets/feedbacks/fb-rider.jpg?v=d55182c1" data-fb="rider" alt="Print da mensagem do Rider Xisnove no Telegram, com a foto do tênis que ele recebeu" width="460" height="433" loading="lazy" />
+              <img src="assets/feedbacks/fb-rider.jpg?v=45edb2fa" data-fb="rider" alt="Print da mensagem do Rider Xisnove no Telegram, com a foto do tênis que ele recebeu" width="460" height="311" loading="lazy" />
             </article>
             <article class="fb-card">
               <div class="fb-name">Tio Bona</div>
-              <img src="assets/feedbacks/fb-tio-bona.jpg?v=21def21a" data-fb="tio-bona" alt="Print da mensagem do Tio Bona no Telegram, com a foto do tênis que ele recebeu" width="460" height="580" loading="lazy" />
+              <img src="assets/feedbacks/fb-tio-bona.jpg?v=4a667025" data-fb="tio-bona" alt="Print da mensagem do Tio Bona no Telegram, com a foto do tênis que ele recebeu" width="460" height="419" loading="lazy" />
             </article>
             <article class="fb-card">
               <div class="fb-name">Edu</div>
-              <img src="assets/feedbacks/fb-edu.jpg?v=0051c50f" data-fb="edu" alt="Print da mensagem do Edu no Telegram, com a foto do tênis que ele recebeu" width="460" height="528" loading="lazy" />
+              <img src="assets/feedbacks/fb-edu.jpg?v=45e7ebe6" data-fb="edu" alt="Print da mensagem do Edu no Telegram, com a foto do tênis que ele recebeu" width="460" height="506" loading="lazy" />
             </article>
             <article class="fb-card">
               <div class="fb-name">Guilherme</div>
-              <img src="assets/feedbacks/fb-guilherme.jpg?v=fbcfcd97" data-fb="guilherme" alt="Print da mensagem do Guilherme no Telegram, com a foto do tênis que ele recebeu" width="460" height="525" loading="lazy" />
+              <img src="assets/feedbacks/fb-guilherme.jpg?v=d9b093fe" data-fb="guilherme" alt="Print da mensagem do Guilherme no Telegram, com a foto do tênis que ele recebeu" width="460" height="449" loading="lazy" />
             </article>
             <article class="fb-card">
               <div class="fb-name">Biel</div>
-              <img src="assets/feedbacks/fb-biel.jpg?v=920cbf86" data-fb="biel" alt="Print da mensagem do Biel no Telegram, com a foto do tênis que ele recebeu" width="460" height="495" loading="lazy" />
+              <img src="assets/feedbacks/fb-biel.jpg?v=46ed515a" data-fb="biel" alt="Print da mensagem do Biel no Telegram, com a foto do tênis que ele recebeu" width="460" height="489" loading="lazy" />
             </article>
             <article class="fb-card">
               <div class="fb-name">A</div>
-              <img src="assets/feedbacks/fb-a.jpg?v=d517d7b5" data-fb="a" alt="Print da mensagem do A no Telegram, com a foto do tênis que ele recebeu" width="460" height="410" loading="lazy" />
+              <img src="assets/feedbacks/fb-a.jpg?v=5eb6efe2" data-fb="a" alt="Print da mensagem do A no Telegram, com a foto do tênis que ele recebeu" width="460" height="360" loading="lazy" />
             </article>
             <article class="fb-card">
-              <div class="fb-name">Marilux F</div>
-              <img src="assets/feedbacks/fb-marilux.jpg?v=a5591828" data-fb="marilux" alt="Print da mensagem da Marilux F no Telegram, com a foto do tênis que ela recebeu" width="460" height="326" loading="lazy" />
+              <div class="fb-name">G</div>
+              <img src="assets/feedbacks/fb-g-adi2000.jpg?v=741483d3" data-fb="g-adi2000" alt="Print da mensagem do G no Telegram, com a foto do tênis que ele recebeu" width="460" height="304" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">Mascarenhas</div>
+              <img src="assets/feedbacks/fb-mascarenhas.jpg?v=86c60bd8" data-fb="mascarenhas" alt="Print da mensagem do Mascarenhas no Telegram, com a foto do tênis que ele recebeu" width="460" height="490" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">Ladrão SAFADO</div>
+              <img src="assets/feedbacks/fb-ladrao-safado.jpg?v=e8e51b76" data-fb="ladrao-safado" alt="Print da mensagem do Ladrão SAFADO no Telegram, com a foto do tênis que ele recebeu" width="460" height="413" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">A</div>
+              <img src="assets/feedbacks/fb-a-adi2000.jpg?v=c6102a0d" data-fb="a-adi2000" alt="Print da mensagem do A no Telegram, com a foto do tênis que ele recebeu" width="460" height="465" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">Carlos</div>
+              <img src="assets/feedbacks/fb-carlos.jpg?v=85f209d4" data-fb="carlos" alt="Print da mensagem do Carlos no Telegram, com a foto do tênis que ele recebeu" width="460" height="476" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">Fani</div>
+              <img src="assets/feedbacks/fb-fani.jpg?v=74b0e063" data-fb="fani" alt="Print da mensagem da Fani no Telegram, com a foto do tênis que ela recebeu" width="460" height="483" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">César Mota</div>
+              <img src="assets/feedbacks/fb-cesar-mota.jpg?v=3d8e9904" data-fb="cesar-mota" alt="Print da mensagem do César Mota no Telegram, com a foto do tênis que ele recebeu" width="460" height="485" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">Alaercio Oliveira</div>
+              <img src="assets/feedbacks/fb-alaercio-oliveira.jpg?v=5904bd9d" data-fb="alaercio-oliveira" alt="Print da mensagem do Alaercio Oliveira no Telegram, com a foto do tênis que ele recebeu" width="460" height="466" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">Alaercio Oliveira</div>
+              <img src="assets/feedbacks/fb-alaercio-oliveira-2.jpg?v=220d41ce" data-fb="alaercio-oliveira-2" alt="Print da mensagem do Alaercio Oliveira no Telegram, com a foto do tênis que ele recebeu" width="460" height="466" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">Bernardo</div>
+              <img src="assets/feedbacks/fb-bernardo.jpg?v=4979f16d" data-fb="bernardo" alt="Print da mensagem do Bernardo no Telegram, com a foto do tênis que ele recebeu" width="460" height="482" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">Guilherme Guedes</div>
+              <img src="assets/feedbacks/fb-guilherme-guedes.jpg?v=4656090b" data-fb="guilherme-guedes" alt="Print da mensagem do Guilherme Guedes no Telegram, com a foto do tênis que ele recebeu" width="460" height="377" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">Guilherme Guedes</div>
+              <img src="assets/feedbacks/fb-guilherme-guedes-2.jpg?v=41e6c5cf" data-fb="guilherme-guedes-2" alt="Print da mensagem do Guilherme Guedes no Telegram, com a foto do tênis que ele recebeu" width="460" height="485" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">Membro do grupo</div>
+              <img src="assets/feedbacks/fb-sem-nome-1.jpg?v=6526d415" data-fb="sem-nome-1" alt="Print da mensagem de um membro do grupo no Telegram, com a foto do tênis que ele recebeu" width="460" height="490" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">Membro do grupo</div>
+              <img src="assets/feedbacks/fb-sem-nome-2.jpg?v=41d50616" data-fb="sem-nome-2" alt="Print da mensagem de um membro do grupo no Telegram, com a foto do tênis que ele recebeu" width="460" height="490" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">Guilherme Guedes</div>
+              <img src="assets/feedbacks/fb-guilherme-guedes-3.jpg?v=87f9e6bf" data-fb="guilherme-guedes-3" alt="Print da mensagem do Guilherme Guedes no Telegram, com a foto do tênis que ele recebeu" width="460" height="470" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">Membro do grupo</div>
+              <img src="assets/feedbacks/fb-sem-nome-3.jpg?v=a57b7806" data-fb="sem-nome-3" alt="Print da mensagem de um membro do grupo no Telegram, com a foto do tênis que ele recebeu" width="460" height="497" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">Igor</div>
+              <img src="assets/feedbacks/fb-igor.jpg?v=9de0bbea" data-fb="igor" alt="Print da mensagem do Igor no Telegram, com a foto do tênis que ele recebeu" width="460" height="432" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">Membro do grupo</div>
+              <img src="assets/feedbacks/fb-sem-nome-4.jpg?v=929dda3d" data-fb="sem-nome-4" alt="Print da mensagem de um membro do grupo no Telegram, com a foto do tênis que ele recebeu" width="460" height="460" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">Alfredo</div>
+              <img src="assets/feedbacks/fb-alfredo.jpg?v=a37ee025" data-fb="alfredo" alt="Print da mensagem do Alfredo no Telegram, com a foto do tênis que ele recebeu" width="460" height="456" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">Membro do grupo</div>
+              <img src="assets/feedbacks/fb-sem-nome-5.jpg?v=e9c8d8fa" data-fb="sem-nome-5" alt="Print da mensagem de um membro do grupo no Telegram, com a foto do tênis que ele recebeu" width="460" height="480" loading="lazy" />
+            </article>
+            <article class="fb-card">
+              <div class="fb-name">Pedro</div>
+              <img src="assets/feedbacks/fb-pedro.jpg?v=bf07e73e" data-fb="pedro" alt="Print da mensagem do Pedro no Telegram, com a foto do tênis que ele recebeu" width="460" height="470" loading="lazy" />
             </article>
           </div>
         </section>
@@ -780,7 +861,7 @@
       // atualiza os cartões com os posts novos por cima dessa base.
       (function () {
         var CHANNEL = 'topdescontospravc';
-        var BAKED = [{"id": 14905, "video": null, "html": "CUPOM 20% OFF NA NIKE<br><br><b>🏷</b> <code>NIKE20</code><br><b>🛒</b> 1.800 produtos selecionados!<br><br>Ver lista: <a href=\"https://link.nike.com.br/Q0y9/5mwlcgtd\" target=\"_blank\" rel=\"noopener\">https://link.nike.com.br/Q0y9/5mwlcgtd</a>", "datetime": "2026-12-08T12:29:51+00:00", "views": "1.66K", "photos": ["assets/tg-14905-0.jpg"]}, {"id": 14906, "video": null, "html": "4 CAMISETAS POR 163 REAIS<br><br><b>🏷</b> Cupom: <code>BAWTOPDESCONTOS</code><br><b>💰</b> + desconto no pix!<br><br>Ver lista: <a href=\"https://bawclothing.com.br/kitsdenataw\" target=\"_blank\" rel=\"noopener\">https://bawclothing.com.br/kitsdenataw</a>", "datetime": "2026-12-08T12:35:26+00:00", "views": "1.68K", "photos": ["assets/tg-14906-0.jpg"]}, {"id": 14907, "video": null, "html": "TAM. 34 ao 44<br><br><b>👟</b> Tênis Asics GT-2160<br><b>🔥</b> De 899,99 por 379,99<br><b>🏷</b> Cupom: <code>VERDE</code><br><br>Na Dafiti: <a href=\"https://tidd.ly/4gFkawL\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4gFkawL</a><br>Lista completa: <a href=\"https://tidd.ly/4BiALht\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4BiALht</a>", "datetime": "2026-12-08T13:30:02+00:00", "views": "1.64K", "photos": ["assets/tg-14907-0.jpg"]}, {"id": 14908, "video": null, "html": "ÚLTIMOS PARES<br><br><b>👟</b> Tênis Adidas Eclyptix 2000<br><b>🔥</b> De 449,99 por 224,99<br><b>🏷</b> Cupom: <code>TOPDESCONTOS</code><br><br>Tam. 37 ao 42: <a href=\"https://clf73e.s.gy/L8aoZe\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/L8aoZe</a>", "datetime": "2026-12-08T14:30:29+00:00", "views": "1.59K", "photos": ["assets/tg-14908-0.jpg"]}, {"id": 14909, "video": null, "html": "ÚLTIMOS PARES MENINAS (34 ao 37)<br><br><b>👟</b> Tênis Converse As-1 Pro<br><b>🔥</b> De 679,99 por 180,49<br><b>🏷</b> Cupom: <code>MAIS05</code><br><br>Beige: <a href=\"https://tidd.ly/4tGPCzz\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4tGPCzz</a><br>Olive: <a href=\"https://tidd.ly/4jZ7YbT\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4jZ7YbT</a>", "datetime": "2026-12-08T16:53:49+00:00", "views": "1.52K", "photos": ["assets/tg-14909-0.jpg"]}, {"id": 14910, "video": null, "html": "BAIXO ESTOQUE<br><br><b>👟</b> Tênis Converse All Star Chuck Taylor Puffed<br><b>🔥</b> De 549,99 por 180,49<br><b>🏷</b> Cupom: <code>MAIS05</code><br><br>Tam. 34 ao 43: <a href=\"https://tidd.ly/4CPe8CL\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4CPe8CL</a>", "datetime": "2026-12-08T16:57:35+00:00", "views": "1.55K", "photos": ["assets/tg-14910-0.jpg"]}, {"id": 14911, "video": null, "html": "PRA QUEM PEDIU CONVERSE &amp; ALL STAR<br><br><b>👟</b> Modelos até 70% off<br><b>🏷</b> Cupom: <code>MAIS05</code><br><b>📏</b> Filtre pelo seu tamanho!<br><br>Ver lista: <a href=\"https://tidd.ly/4tQVK8M\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4tQVK8M</a><br><br>Sobre a loja divulgada: fechamos parceria com a Clóvis Calçados, tradicional rede paulista com mais de 50 anos de história.", "datetime": "2026-12-08T17:17:10+00:00", "views": "1.58K", "photos": ["assets/tg-14911-0.jpg"]}, {"id": 14912, "video": null, "html": "TAM. 37 ao 43<br><br><b>👟</b> Tênis Nike Zoom Skylon 11<br><b>🔥</b> De 999,99 por 476,99<br><b>🏷</b> 52% off<br><br>Na Nike: <a href=\"https://link.nike.com.br/Q0y9/a5nbvb9e\" target=\"_blank\" rel=\"noopener\">https://link.nike.com.br/Q0y9/a5nbvb9e</a>", "datetime": "2026-12-08T17:39:56+00:00", "views": "1.63K", "photos": ["assets/tg-14912-0.jpg"]}, {"id": 14913, "video": null, "html": "TAM. 36 ao 43<br><br><b>👟</b> Tênis Nike SB Code 58<br><b>🔥</b> De 699,99 por 329,99<br><b>🏷</b> 53% off<br><br>White: <a href=\"https://link.nike.com.br/Q0y9/xh5b64n5\" target=\"_blank\" rel=\"noopener\">link.nike.com.br/Q0y9/xh5b64n5</a><br>Black: <a href=\"https://link.nike.com.br/Q0y9/m728zqdk\" target=\"_blank\" rel=\"noopener\">link.nike.com.br/Q0y9/m728zqdk</a>", "datetime": "2026-12-08T17:44:26+00:00", "views": "1.66K", "photos": ["assets/tg-14913-0.jpg"]}, {"id": 14914, "video": null, "html": "TAM. 38 ao 44<br><br><b>👟</b> Tênis Adidas Adistar Control 3<br><b>🔥</b> De 699,99 por 338,26<br><b>🏷</b> Cupom: <code>PEGA40</code><br><br>Na Dafiti: <a href=\"https://tidd.ly/4g9lKFV\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4g9lKFV</a><br>Lista: <a href=\"https://tidd.ly/4f7bJJw\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4f7bJJw</a>", "datetime": "2026-12-09T12:26:07+00:00", "views": "977", "photos": ["assets/tg-14914-0.jpg"]}, {"id": 14915, "video": null, "html": "COLORWAY INÉDITA NA PROMO<br><br><b>👟</b> Tênis Asics Gel-1130<br><b>🔥</b> De 699,99 por 389,99<br><b>🏷</b> Cupom: <code>QUERO15</code><br><br>Tam. 34 ao 44: <a href=\"https://tidd.ly/46OmCeE\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/46OmCeE</a><br>Lista: <a href=\"https://tidd.ly/4jJiBOQ\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4jJiBOQ</a>", "datetime": "2026-12-09T12:56:15+00:00", "views": "914", "photos": ["assets/tg-14915-0.jpg"]}, {"id": 14916, "video": null, "html": "TAM. 34 ao 39 MENINAS<br><br><b>👟</b> Tênis Asics Japan S<br><b>🔥</b> De 499,99 por 220,99<br><b>🏷</b> Cupom: <code>QUERO15</code><br><br>Na Dafiti: <a href=\"https://tidd.ly/4rMU9Qb\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4rMU9Qb</a><br>Lista: <a href=\"https://tidd.ly/4jJiBOQ\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4jJiBOQ</a>", "datetime": "2026-12-09T13:15:28+00:00", "views": "869", "photos": ["assets/tg-14916-0.jpg"]}, {"id": 14917, "video": null, "html": "TAM. 34 ao 44<br><br><b>👟</b> Tênis Vans Upland 2-Tone<br><b>🔥</b> De 649,99 por 379,99<br><b>🏷</b> Cupom: <code>QUERO15</code><br><br>Na Dafiti: <a href=\"https://tidd.ly/4iKFtgi\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4iKFtgi</a><br>Lista: <a href=\"https://tidd.ly/4jJiBOQ\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4jJiBOQ</a>", "datetime": "2026-12-09T13:28:46+00:00", "views": "850", "photos": ["assets/tg-14917-0.jpg"]}, {"id": 14919, "video": null, "html": "TAM. 34 ao 44<br><br><b>👟</b> Tênis Asics Gel-Kayano 14 <br><b>🔥</b> De 1.199,99 por 584,99<br><b>🏷</b> Cupom: <code>TOPDESCONTOS</code><br><br>- <a href=\"https://clf73e.s.gy/vaHa7Z\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/vaHa7Z</a><br>- <a href=\"https://clf73e.s.gy/P9JP4o\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/P9JP4o</a><br>- <a href=\"https://clf73e.s.gy/ILqGtP\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/ILqGtP</a><br>- <a href=\"https://clf73e.s.gy/RECdbv\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/RECdbv</a><br>- <a href=\"https://clf73e.s.gy/iZRCrL\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/iZRCrL</a>", "datetime": "2026-12-09T16:30:22+00:00", "views": "211", "photos": ["assets/tg-14919-0.jpg"]}, {"id": 14920, "video": null, "html": "TAM. 34 ao 39 MENINAS<br><br><b>👟</b> Tênis Adidas SL 72 OG<br><b>🔥</b> De 699,99 por 386,99<br><b>🏷</b> Cupom: <code>GOOGLE10</code><br><br>Na Dafiti: <a href=\"https://tidd.ly/4jDhcJt\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4jDhcJt</a>", "datetime": "2026-12-09T16:50:22+00:00", "views": "12", "photos": ["assets/tg-14920-0.jpg"]}, {"id": 14921, "video": null, "html": "MENOR PREÇO, ÚLTIMOS PARES<br><br><b>👟</b> Tênis New Balance Fresh Foam Trainer<br><b>🔥</b> De 999,99 por 379,99<br><b>🏷</b> 62% off<br><br>Na Renner: <a href=\"https://tidd.ly/4Ab0UOk\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4Ab0UOk</a>", "datetime": "2026-12-09T17:21:37+00:00", "views": "1.38K", "photos": ["assets/tg-14921-0.jpg"]}, {"id": 14924, "video": null, "html": "ÚLTIMOS PARES<br><br><b>👟</b> Tênis Puma Park Lifestyle<br><b>🔥</b> De 499,99 por 170,99<br><b>🏷</b> Cupom: <code>TOPDESCONTOS</code><br><br>Tam. 39 e 40: <a href=\"https://clf73e.s.gy/6grggy\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/6grggy</a>", "datetime": "2026-12-10T11:11:48+00:00", "views": "275", "photos": ["assets/tg-14924-0.jpg"]}, {"id": 14925, "video": null, "html": "TAM. 34 ao 39 MENINAS<br><br><b>👟</b> Tênis Adidas MEGA GHOSTRIDE<br><b>🔥</b> De 1.499,99 por 526,49<br><b>🏷</b> Cupom: <code>PARCEIRONETS</code><br><br>Na Netshoes: <a href=\"https://clf73e.s.gy/M11yJe\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/M11yJe</a>", "datetime": "2026-12-10T11:37:30+00:00", "views": "136", "photos": ["assets/tg-14925-0.jpg"]}, {"id": 14926, "video": null, "html": "PRO FUTEBOL DE CAMPO<br><br><b>👟</b> Chuteira Puma Future 9 Pro<br><b>🔥</b> De 1.199,99 por 470,24<br><b>🏷</b> Cupom: <code>TOPDESCONTOS</code><br><br>Tam. 37 ao 44: <a href=\"https://clf73e.s.gy/uWB5vR\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/uWB5vR</a>", "datetime": "2026-12-10T12:05:00+00:00", "views": "", "photos": ["assets/tg-14926-0.jpg"]}, {"id": 14927, "video": null, "html": "PRA CORRIDA!!! TAM. 35 ao 42<br><br><b>👟</b> Tênis Brooks Glycerin 22<br><b>🔥</b> De 1.399,99 por 572,84<br><b>🏷</b> Cupom: <code>TOPDESCONTOS</code><br><br>Masc: <a href=\"https://clf73e.s.gy/DpGbGk\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/DpGbGk</a><br>Fem: <a href=\"https://clf73e.s.gy/AYYbsL\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/AYYbsL</a>", "datetime": "2026-12-10T12:35:00+00:00", "views": "", "photos": ["assets/tg-14927-0.jpg"]}, {"id": 14928, "video": null, "html": "PRO BASQUETE<br><br><b>👟</b> Tênis Nike Air Zoom G.T. Academy 2<br><b>🔥</b> De 799,99 por 399,99<br><b>🏷</b> 50% off<br><br>Tam. 37 ao 44: <a href=\"https://link.nike.com.br/Q0y9/3ee9d4av\" target=\"_blank\" rel=\"noopener\">https://link.nike.com.br/Q0y9/3ee9d4av</a>", "datetime": "2026-12-10T16:19:57+00:00", "views": "309", "photos": ["assets/tg-14928-0.jpg"]}, {"id": 14929, "video": null, "html": "TAM. 37 ao 44<br><br><b>👟</b> Tênis Nike Air Max Plus TN<br><b>🔥</b> De 1.399,99 por 699,99<br><b>🏷</b> 50% off<br><br>- <a href=\"https://link.nike.com.br/Q0y9/83wr06qn\" target=\"_blank\" rel=\"noopener\">https://link.nike.com.br/Q0y9/83wr06qn</a><br>- <a href=\"https://link.nike.com.br/Q0y9/tast0kql\" target=\"_blank\" rel=\"noopener\">https://link.nike.com.br/Q0y9/tast0kql</a>", "datetime": "2026-12-10T16:28:10+00:00", "views": "244", "photos": ["assets/tg-14929-0.jpg"]}, {"id": 14930, "video": null, "html": "COLORWAY INÉDITA NA PROMO<br><br><b>👟</b> Tênis Nike SB Force 58<br><b>🔥</b> De 449,99 por 259,99<br><b>📏</b> Tam. 37 ao 44<br><br>Na Nike: <a href=\"https://link.nike.com.br/Q0y9/lav4lnuk\" target=\"_blank\" rel=\"noopener\">https://link.nike.com.br/Q0y9/lav4lnuk</a>", "datetime": null, "views": "", "photos": ["assets/tg-14930-0.jpg"]}, {"id": 14931, "video": null, "html": "MENOR VALOR HISTÓRICO MENINAS<br><br><b>👟</b> Tênis Nike Vomero 18<br><b>🔥</b> De 999,99 por 505,39<br><b>🏷</b> Cupom: <code>GANHEI30</code><br><b>🎟</b> Código Influenciador: <code>TOPDESCONTOS</code><br><br>Tam. 34 ao 39: <a href=\"https://clf73e.s.gy/YDGJ0E\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/YDGJ0E</a><br><br>É necessário combar os 2 cupons pra chegar nesse preço!", "datetime": null, "views": "", "photos": ["assets/tg-14931-0.jpg"]}];
+        var BAKED = [{"id": 14912, "video": null, "html": "TAM. 37 ao 43<br><br><b>👟</b> Tênis Nike Zoom Skylon 11<br><b>🔥</b> De 999,99 por 476,99<br><b>🏷</b> 52% off<br><br>Na Nike: <a href=\"https://link.nike.com.br/Q0y9/a5nbvb9e\" target=\"_blank\" rel=\"noopener\">https://link.nike.com.br/Q0y9/a5nbvb9e</a>", "datetime": "2026-12-08T17:39:56+00:00", "views": "1.63K", "photos": ["assets/tg-14912-0.jpg"]}, {"id": 14913, "video": null, "html": "TAM. 36 ao 43<br><br><b>👟</b> Tênis Nike SB Code 58<br><b>🔥</b> De 699,99 por 329,99<br><b>🏷</b> 53% off<br><br>White: <a href=\"https://link.nike.com.br/Q0y9/xh5b64n5\" target=\"_blank\" rel=\"noopener\">link.nike.com.br/Q0y9/xh5b64n5</a><br>Black: <a href=\"https://link.nike.com.br/Q0y9/m728zqdk\" target=\"_blank\" rel=\"noopener\">link.nike.com.br/Q0y9/m728zqdk</a>", "datetime": "2026-12-08T17:44:26+00:00", "views": "1.66K", "photos": ["assets/tg-14913-0.jpg"]}, {"id": 14914, "video": null, "html": "TAM. 38 ao 44<br><br><b>👟</b> Tênis Adidas Adistar Control 3<br><b>🔥</b> De 699,99 por 338,26<br><b>🏷</b> Cupom: <code>PEGA40</code><br><br>Na Dafiti: <a href=\"https://tidd.ly/4g9lKFV\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4g9lKFV</a><br>Lista: <a href=\"https://tidd.ly/4f7bJJw\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4f7bJJw</a>", "datetime": "2026-12-09T12:26:07+00:00", "views": "977", "photos": ["assets/tg-14914-0.jpg"]}, {"id": 14915, "video": null, "html": "COLORWAY INÉDITA NA PROMO<br><br><b>👟</b> Tênis Asics Gel-1130<br><b>🔥</b> De 699,99 por 389,99<br><b>🏷</b> Cupom: <code>QUERO15</code><br><br>Tam. 34 ao 44: <a href=\"https://tidd.ly/46OmCeE\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/46OmCeE</a><br>Lista: <a href=\"https://tidd.ly/4jJiBOQ\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4jJiBOQ</a>", "datetime": "2026-12-09T12:56:15+00:00", "views": "914", "photos": ["assets/tg-14915-0.jpg"]}, {"id": 14916, "video": null, "html": "TAM. 34 ao 39 MENINAS<br><br><b>👟</b> Tênis Asics Japan S<br><b>🔥</b> De 499,99 por 220,99<br><b>🏷</b> Cupom: <code>QUERO15</code><br><br>Na Dafiti: <a href=\"https://tidd.ly/4rMU9Qb\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4rMU9Qb</a><br>Lista: <a href=\"https://tidd.ly/4jJiBOQ\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4jJiBOQ</a>", "datetime": "2026-12-09T13:15:28+00:00", "views": "869", "photos": ["assets/tg-14916-0.jpg"]}, {"id": 14917, "video": null, "html": "TAM. 34 ao 44<br><br><b>👟</b> Tênis Vans Upland 2-Tone<br><b>🔥</b> De 649,99 por 379,99<br><b>🏷</b> Cupom: <code>QUERO15</code><br><br>Na Dafiti: <a href=\"https://tidd.ly/4iKFtgi\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4iKFtgi</a><br>Lista: <a href=\"https://tidd.ly/4jJiBOQ\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4jJiBOQ</a>", "datetime": "2026-12-09T13:28:46+00:00", "views": "850", "photos": ["assets/tg-14917-0.jpg"]}, {"id": 14919, "video": null, "html": "TAM. 34 ao 44<br><br><b>👟</b> Tênis Asics Gel-Kayano 14 <br><b>🔥</b> De 1.199,99 por 584,99<br><b>🏷</b> Cupom: <code>TOPDESCONTOS</code><br><br>- <a href=\"https://clf73e.s.gy/vaHa7Z\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/vaHa7Z</a><br>- <a href=\"https://clf73e.s.gy/P9JP4o\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/P9JP4o</a><br>- <a href=\"https://clf73e.s.gy/ILqGtP\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/ILqGtP</a><br>- <a href=\"https://clf73e.s.gy/RECdbv\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/RECdbv</a><br>- <a href=\"https://clf73e.s.gy/iZRCrL\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/iZRCrL</a>", "datetime": "2026-12-09T16:30:22+00:00", "views": "211", "photos": ["assets/tg-14919-0.jpg"]}, {"id": 14920, "video": null, "html": "TAM. 34 ao 39 MENINAS<br><br><b>👟</b> Tênis Adidas SL 72 OG<br><b>🔥</b> De 699,99 por 386,99<br><b>🏷</b> Cupom: <code>GOOGLE10</code><br><br>Na Dafiti: <a href=\"https://tidd.ly/4jDhcJt\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4jDhcJt</a>", "datetime": "2026-12-09T16:50:22+00:00", "views": "12", "photos": ["assets/tg-14920-0.jpg"]}, {"id": 14921, "video": null, "html": "MENOR PREÇO, ÚLTIMOS PARES<br><br><b>👟</b> Tênis New Balance Fresh Foam Trainer<br><b>🔥</b> De 999,99 por 379,99<br><b>🏷</b> 62% off<br><br>Na Renner: <a href=\"https://tidd.ly/4Ab0UOk\" target=\"_blank\" rel=\"noopener\">https://tidd.ly/4Ab0UOk</a>", "datetime": "2026-12-09T17:21:37+00:00", "views": "1.38K", "photos": ["assets/tg-14921-0.jpg"]}, {"id": 14924, "video": null, "html": "ÚLTIMOS PARES<br><br><b>👟</b> Tênis Puma Park Lifestyle<br><b>🔥</b> De 499,99 por 170,99<br><b>🏷</b> Cupom: <code>TOPDESCONTOS</code><br><br>Tam. 39 e 40: <a href=\"https://clf73e.s.gy/6grggy\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/6grggy</a>", "datetime": "2026-12-10T11:11:48+00:00", "views": "275", "photos": ["assets/tg-14924-0.jpg"]}, {"id": 14925, "video": null, "html": "TAM. 34 ao 39 MENINAS<br><br><b>👟</b> Tênis Adidas MEGA GHOSTRIDE<br><b>🔥</b> De 1.499,99 por 526,49<br><b>🏷</b> Cupom: <code>PARCEIRONETS</code><br><br>Na Netshoes: <a href=\"https://clf73e.s.gy/M11yJe\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/M11yJe</a>", "datetime": "2026-12-10T11:37:30+00:00", "views": "136", "photos": ["assets/tg-14925-0.jpg"]}, {"id": 14926, "video": null, "html": "PRO FUTEBOL DE CAMPO<br><br><b>👟</b> Chuteira Puma Future 9 Pro<br><b>🔥</b> De 1.199,99 por 470,24<br><b>🏷</b> Cupom: <code>TOPDESCONTOS</code><br><br>Tam. 37 ao 44: <a href=\"https://clf73e.s.gy/uWB5vR\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/uWB5vR</a>", "datetime": "2026-12-10T12:05:00+00:00", "views": "", "photos": ["assets/tg-14926-0.jpg"]}, {"id": 14927, "video": null, "html": "PRA CORRIDA!!! TAM. 35 ao 42<br><br><b>👟</b> Tênis Brooks Glycerin 22<br><b>🔥</b> De 1.399,99 por 572,84<br><b>🏷</b> Cupom: <code>TOPDESCONTOS</code><br><br>Masc: <a href=\"https://clf73e.s.gy/DpGbGk\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/DpGbGk</a><br>Fem: <a href=\"https://clf73e.s.gy/AYYbsL\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/AYYbsL</a>", "datetime": "2026-12-10T12:35:00+00:00", "views": "", "photos": ["assets/tg-14927-0.jpg"]}, {"id": 14928, "video": null, "html": "PRO BASQUETE<br><br><b>👟</b> Tênis Nike Air Zoom G.T. Academy 2<br><b>🔥</b> De 799,99 por 399,99<br><b>🏷</b> 50% off<br><br>Tam. 37 ao 44: <a href=\"https://link.nike.com.br/Q0y9/3ee9d4av\" target=\"_blank\" rel=\"noopener\">https://link.nike.com.br/Q0y9/3ee9d4av</a>", "datetime": "2026-12-10T16:19:57+00:00", "views": "309", "photos": ["assets/tg-14928-0.jpg"]}, {"id": 14929, "video": null, "html": "TAM. 37 ao 44<br><br><b>👟</b> Tênis Nike Air Max Plus TN<br><b>🔥</b> De 1.399,99 por 699,99<br><b>🏷</b> 50% off<br><br>- <a href=\"https://link.nike.com.br/Q0y9/83wr06qn\" target=\"_blank\" rel=\"noopener\">https://link.nike.com.br/Q0y9/83wr06qn</a><br>- <a href=\"https://link.nike.com.br/Q0y9/tast0kql\" target=\"_blank\" rel=\"noopener\">https://link.nike.com.br/Q0y9/tast0kql</a>", "datetime": "2026-12-10T16:28:10+00:00", "views": "244", "photos": ["assets/tg-14929-0.jpg"]}, {"id": 14930, "video": null, "html": "COLORWAY INÉDITA NA PROMO<br><br><b>👟</b> Tênis Nike SB Force 58<br><b>🔥</b> De 449,99 por 259,99<br><b>📏</b> Tam. 37 ao 44<br><br>Na Nike: <a href=\"https://link.nike.com.br/Q0y9/lav4lnuk\" target=\"_blank\" rel=\"noopener\">https://link.nike.com.br/Q0y9/lav4lnuk</a>", "datetime": null, "views": "", "photos": ["assets/tg-14930-0.jpg"]}, {"id": 14931, "video": null, "html": "MENOR VALOR HISTÓRICO MENINAS<br><br><b>👟</b> Tênis Nike Vomero 18<br><b>🔥</b> De 999,99 por 505,39<br><b>🏷</b> Cupom: <code>GANHEI30</code><br><b>🎟</b> Código Influenciador: <code>TOPDESCONTOS</code><br><br>Tam. 34 ao 39: <a href=\"https://clf73e.s.gy/YDGJ0E\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/YDGJ0E</a><br><br>É necessário combar os 2 cupons pra chegar nesse preço!", "datetime": null, "views": "", "photos": ["assets/tg-14931-0.jpg"]}, {"id": 14932, "video": null, "html": "BAIXO ESTOQUE, ÚLTIMOS PARES<br><br><b>👟</b> Tênis Under Armour Charged Quicker 2<br><b>🔥</b> De 499,99 por 189,52<br><b>🏷</b> Cupom: <code>GANHEI30</code><br><b>🎟</b> Código Influenciador: <code>TOPDESCONTOS</code><br><br>Tam. 38 ao 43: <a href=\"https://clf73e.s.gy/3sPOVw\" target=\"_blank\" rel=\"noopener\">https://clf73e.s.gy/3sPOVw</a><br><br>É necessário combar os 2 cupons pra chegar nesse preço!", "datetime": "2026-12-10T18:36:54+00:00", "views": "180", "photos": ["assets/tg-14932-0.jpg"]}];
         var BLOCKED_IDS = { 14918: 1, 14922: 1 };
         function plainTextFromHtml(html) {
           if (!html) return '';
