@@ -9,7 +9,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
-<!-- Meta Pixel: inserir aqui após a criação do pixel -->
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1851504165985098');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1851504165985098&ev=PageView&noscript=1"/></noscript>
+<!-- Fim Meta Pixel -->
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
   body {
@@ -117,5 +132,11 @@
 
   <footer>Top Descontos · <a href="https://topdescontospravc.com.br/">topdescontospravc.com.br</a></footer>
 </div>
+<script>
+  // Clique no botão de entrar no WhatsApp = conversão (Lead) que o anúncio otimiza
+  document.getElementById('btn-whats').addEventListener('click', function(){ fbq('track', 'Lead'); });
+  document.getElementById('btn-whats-2').addEventListener('click', function(){ fbq('track', 'Lead'); });
+  document.getElementById('btn-telegram').addEventListener('click', function(){ fbq('trackCustom', 'EntrarTelegram'); });
+</script>
 </body>
 </html>
