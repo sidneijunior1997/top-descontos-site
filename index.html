@@ -1277,8 +1277,21 @@
             if (panels[k]) panels[k].hidden = k !== name;
           });
         }
+        function tabFromUrl() {
+          var path = (window.location.pathname || '').replace(/\/+$/, '');
+          var hash = window.location.hash || '';
+          if (path.slice(-7) === '/cupons' || hash === '#cupons') return 'cupons';
+          if (path.slice(-10) === '/feedbacks' || hash === '#feedbacks') return 'feedbacks';
+          return 'promocoes';
+        }
+        activate(tabFromUrl());
         tabs.forEach(function (t) {
-          t.addEventListener('click', function () { activate(t.getAttribute('data-tab')); });
+          t.addEventListener('click', function () {
+            var name = t.getAttribute('data-tab');
+            activate(name);
+            var path = name === 'cupons' ? '/cupons' : name === 'feedbacks' ? '/feedbacks' : '/';
+            try { window.history.replaceState(null, '', path); } catch (e) {}
+          });
         });
       })();
     </script>
